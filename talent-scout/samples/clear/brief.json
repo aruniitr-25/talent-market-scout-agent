@@ -1,0 +1,70 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "There are 51 relevant postings found, with 39 posted in the last 14 days and 10% of postings disclosing usable pay. The median disclosed pay is INR 1,450,000 a year, and the middle 50% is INR 1,100,000 to INR 1,600,000 a year.",
+  "insights": [
+    {
+      "finding": "51 relevant postings found; 39 posted in the last 14 days.",
+      "confidence": "High",
+      "postings_behind": 51
+    },
+    {
+      "finding": "Top employers: Eurofins GSC IT DC (3), Smiths Detection (2), India\u2019s first online school (2), Target (2), Euromonitor (2).",
+      "confidence": "High",
+      "postings_behind": 11
+    },
+    {
+      "finding": "Median disclosed pay INR 1,450,000 a year; middle 50% is INR 1,100,000 to INR 1,600,000 a year. 10% of postings disclose usable pay.",
+      "confidence": "Low",
+      "postings_behind": 5
+    },
+    {
+      "finding": "SQL appears in 4 of 51 postings.",
+      "confidence": "Low",
+      "postings_behind": 4
+    },
+    {
+      "finding": "Power BI appears in 2 of 51 postings.",
+      "confidence": "Low",
+      "postings_behind": 2
+    },
+    {
+      "finding": "Python appears in 2 of 51 postings.",
+      "confidence": "Low",
+      "postings_behind": 2
+    },
+    {
+      "finding": "Gis appears in 2 of 51 postings.",
+      "confidence": "Low",
+      "postings_behind": 2
+    },
+    {
+      "finding": "Power Query appears in 1 of 51 postings.",
+      "confidence": "Low",
+      "postings_behind": 1
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": "INR 1,100,000 to INR 1,600,000 a year",
+    "lead_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "Gis",
+      "Power Query"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Multiple employers are actively hiring with 51 relevant postings found.",
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_analysed": 145,
+    "assumptions": [
+      "Searched 'Bangalore' (in), last 30 days, titles: Data Analyst, Data Analytics Specialist, Business Data Analyst.",
+      "Salaries are in INR; no currency conversion is done.",
+      "Adzuna's predicted salaries are excluded.",
+      "Outlook reflects job ads only; talent supply is not measured."
+    ]
+  }
+}

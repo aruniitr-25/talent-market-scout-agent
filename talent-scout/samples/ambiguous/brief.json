@@ -1,0 +1,80 @@
+{
+  "role": "Engineer",
+  "location": "Austin",
+  "summary": "Out of 65 relevant postings found, 36 were posted in the last 14 days with a median disclosed pay of 174800. The middle 50% ranges from 141235 to 188875, and 17% of postings disclose usable pay.",
+  "insights": [
+    {
+      "finding": "65 relevant postings found; 36 posted in the last 14 days.",
+      "confidence": "High",
+      "postings_behind": 65
+    },
+    {
+      "finding": "Top employers: Cognizant (5), Oracle (5), DataAnnotation (4), Apex Systems (3), Apple (3).",
+      "confidence": "High",
+      "postings_behind": 20
+    },
+    {
+      "finding": "Median disclosed pay USD 174,800 a year; middle 50% is USD 141,235 to USD 188,875 a year. 17% of postings disclose usable pay.",
+      "confidence": "Low",
+      "postings_behind": 11
+    },
+    {
+      "finding": "Java appears in 6 of 65 postings.",
+      "confidence": "Low",
+      "postings_behind": 6
+    },
+    {
+      "finding": "Sdks appears in 3 of 65 postings.",
+      "confidence": "Low",
+      "postings_behind": 3
+    },
+    {
+      "finding": "Apis appears in 3 of 65 postings.",
+      "confidence": "Low",
+      "postings_behind": 3
+    },
+    {
+      "finding": "Python appears in 3 of 65 postings.",
+      "confidence": "Low",
+      "postings_behind": 3
+    },
+    {
+      "finding": "Mlops appears in 2 of 65 postings.",
+      "confidence": "Low",
+      "postings_behind": 2
+    }
+  ],
+  "recommendations": {
+    "job_title": "AI Engineer",
+    "salary_band": "USD 141,235 to USD 188,875 a year",
+    "lead_skills": [
+      "Java",
+      "Sdks",
+      "Apis",
+      "Python",
+      "Mlops"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "There are 65 postings with multiple major employers seeking the same profile.",
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "What specific type of engineering role are you looking for?",
+        "answer": "AI Engireer"
+      },
+      {
+        "question": "Which city or region in Texas would you like to search in?",
+        "answer": "Austin"
+      }
+    ],
+    "postings_analysed": 105,
+    "assumptions": [
+      "Searched 'Austin' (us), last 30 days, titles: AI Engineer, Artificial Intelligence Engineer, Machine Learning Engineer, AI Developer.",
+      "A batch of 50 postings could not be analysed (GoogleAPIError).",
+      "Salaries are in USD; no currency conversion is done.",
+      "Adzuna's predicted salaries are excluded.",
+      "Outlook reflects job ads only; talent supply is not measured."
+    ]
+  }
+}
